@@ -4,14 +4,18 @@ import partytown from '@astrojs/partytown';
 export default defineConfig({
   site: "https://straykerpl.github.io/blog/",
   base: "/blog",
-  security: {
-    csp: true,
-  },
   integrations: [
     partytown({
       config: {
         forward: ["dataLayer.push"],
       }
     })
-  ]
+  ],
+  security: {
+    csp: {
+      scriptDirective: {
+        resources: ["'self'", 'https://www.googletagmanager.com/*', 'https://straykerpl.github.io/blog/gtm.js']
+      },
+    }
+  },
 });

@@ -14,7 +14,7 @@ export default defineConfig({
   security: {
     csp: {
       scriptDirective: {
-        resources: ["'self'", 'https://www.googletagmanager.com/gtm.js', 'https://straykerpl.github.io/blog/gtm.js']
+        resources: ["'self'", 'https://www.googletagmanager.com/gtm.js', 'https://straykerpl.github.io/blog/gtm.js', 'https://skrypt-cookies.pl/id/95b3adf4cbe9d456.js']
       },
     }
   },
